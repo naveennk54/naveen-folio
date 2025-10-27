@@ -1,96 +1,52 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { BrainCircuit, CodeXml, GitGraph, Database, Bot, Workflow } from 'lucide-react';
-import React, { useState, useEffect } from 'react';
 
-const icons = [
-  { icon: BrainCircuit },
-  { icon: CodeXml },
-  { icon: GitGraph },
-  { icon: Database },
-  { icon: Bot },
-  { icon: Workflow },
-];
-
-const FloatingIcons = () => {
-  const [iconDetails, setIconDetails] = useState<any[]>([]);
-
-  useEffect(() => {
-    const generateIconDetails = () => {
-      return Array.from({ length: 15 }).map((_, i) => {
-        const IconComponent = icons[i % icons.length].icon;
-        const size = Math.random() * 40 + 20; // Size between 20 and 60
-        const duration = Math.random() * 20 + 15; // Duration between 15s and 35s
-        const delay = Math.random() * 10;
-        const startX = Math.random() * 100;
-        const startY = Math.random() * 100;
-        const endX = Math.random() * 100;
-        const endY = Math.random() * 100;
-        const rotationStart = Math.random() * 360;
-        const rotationEnd = rotationStart + (Math.random() > 0.5 ? 180 : -180);
-
-        return {
-          id: i,
-          Component: IconComponent,
-          size,
-          duration,
-          delay,
-          startX,
-          startY,
-          endX,
-          endY,
-          rotationStart,
-          rotationEnd,
-        };
-      });
-    };
-    setIconDetails(generateIconDetails());
-  }, []);
-
+export function BackgroundAnimation() {
   return (
     <div className="fixed top-0 left-0 w-full h-full overflow-hidden z-0 pointer-events-none">
       <div className="absolute inset-0 bg-background">
-        {iconDetails.map(detail => (
-          <motion.div
-            key={detail.id}
-            initial={{
-              x: `${detail.startX}%`,
-              y: `${detail.startY}%`,
-              opacity: 0,
-              rotate: detail.rotationStart,
-              scale: 0.8,
-            }}
-            animate={{
-              x: [`${detail.startX}%`, `${detail.endX}%`, `${detail.startX}%`],
-              y: [`${detail.startY}%`, `${detail.endY}%`, `${detail.startY}%`],
-              opacity: [0, 0.15, 0],
-              rotate: [detail.rotationStart, detail.rotationEnd, detail.rotationStart],
-              scale: [0.8, 1.2, 0.8],
-            }}
-            transition={{
-              duration: detail.duration,
-              delay: detail.delay,
-              ease: 'linear',
-              repeat: Infinity,
-            }}
-            style={{
-              position: 'absolute',
-              willChange: 'transform, opacity',
-            }}
-          >
-            <detail.Component
-              style={{
-                width: detail.size,
-                height: detail.size,
+        <motion.svg
+          className="absolute inset-0 w-full h-full"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+          viewBox="0 0 1920 1080"
+        >
+          <defs>
+            <linearGradient id="line-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="hsl(var(--primary) / 0.5)" />
+              <stop offset="100%" stopColor="hsl(var(--accent) / 0.5)" />
+            </linearGradient>
+          </defs>
+          {Array.from({ length: 50 }).map((_, i) => (
+            <motion.path
+              key={i}
+              initial={{ pathLength: 0, opacity: 0, d: `M -100, ${i * 40 + -200} Q 480, ${i * 40 + Math.sin(i) * 100}, 960, ${i * 40 + Math.cos(i) * 100} T 2020, ${i * 40 + Math.sin(i) * 50}` }}
+              animate={{
+                d: [
+                  `M -100, ${i * 40 + -200} Q 480, ${i * 40 + Math.sin(i) * 100}, 960, ${i * 40 + Math.cos(i) * 100} T 2020, ${i * 40 + Math.sin(i) * 50}`,
+                  `M -100, ${i * 40 + -200} Q 480, ${i * 40 + Math.cos(i) * 100}, 960, ${i * 40 + Math.sin(i) * 100} T 2020, ${i * 40 + Math.cos(i) * 50}`,
+                  `M -100, ${i * 40 + -200} Q 480, ${i * 40 + Math.sin(i) * 100}, 960, ${i * 40 + Math.cos(i) * 100} T 2020, ${i * 40 + Math.sin(i) * 50}`,
+                ]
               }}
-              className="text-primary/50"
-              strokeWidth={1}
+              transition={{
+                duration: 40,
+                repeat: Infinity,
+                repeatType: 'mirror',
+                ease: 'easeInOut',
+                delay: i * 0.2,
+              }}
+              stroke="url(#line-gradient)"
+              strokeWidth="0.5"
+              fill="none"
+              style={{
+                opacity: 0.3
+              }}
             />
-          </motion.div>
-        ))}
+          ))}
+        </motion.svg>
       </div>
-      <div
+       <div
         className="absolute inset-0 opacity-50"
         style={{
           backgroundImage: 'radial-gradient(circle at 25% 30%, hsl(var(--primary) / 0.1), transparent 40%), radial-gradient(circle at 75% 70%, hsl(var(--accent) / 0.1), transparent 40%)',
@@ -98,6 +54,4 @@ const FloatingIcons = () => {
       ></div>
     </div>
   );
-};
-
-export { FloatingIcons as BackgroundAnimation };
+}
