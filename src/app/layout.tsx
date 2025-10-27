@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
+import { BackgroundAnimation } from '@/components/background-animation';
 
 export const metadata: Metadata = {
   title: "Naveen's Folio | AI Engineer",
@@ -27,8 +28,9 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-body antialiased">
-        {children}
+      <body className="font-body antialiased relative">
+        <BackgroundAnimation />
+        <div className="relative z-10">{children}</div>
         <Toaster />
       </body>
     </html>

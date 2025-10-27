@@ -95,4 +95,34 @@
       background-position: 0% 50%;
     }
   }
+
+  @keyframes move {
+    0% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+      opacity: 0.5;
+    }
+    50% {
+      transform: translateY(200px) translateX(-300px) rotate(180deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(0) translateX(0) rotate(360deg);
+      opacity: 0.5;
+    }
+  }
+
+  @keyframes move-reverse {
+    0% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+      opacity: 0.6;
+    }
+    50% {
+      transform: translateY(-250px) translateX(200px) rotate(-180deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(0) translateX(0) rotate(-360deg);
+      opacity: 0.6;
+    }
+  }
 }
