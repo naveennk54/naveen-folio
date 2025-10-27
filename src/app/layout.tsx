@@ -30,7 +30,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased relative">
         <BackgroundAnimation />
-        <div className="relative z-10">{children}</div>
+        <div className="relative z-10 flex min-h-screen flex-col">{children}</div>
         <Toaster />
       </body>
     </html>
