@@ -19,7 +19,7 @@ export function Services() {
           {services.map((service) => (
             <Card
               key={service.title}
-              className="transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/30"
+              className="transform transition-all duration-500 ease-in-out hover:-translate-y-3 hover:shadow-2xl hover:shadow-primary/40"
             >
               <CardHeader className="flex flex-row items-center gap-4">
                 <div className="rounded-lg bg-primary/10 p-3 ring-1 ring-primary/40">
