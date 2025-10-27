@@ -64,7 +64,7 @@ export function ContactSection() {
 
   return (
     <section id="contact" className="bg-secondary">
-      <Container>
+      <Container className="px-4 sm:px-6 lg:px-8">
         <MotionWrapper>
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">

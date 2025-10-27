@@ -3,7 +3,7 @@ import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'SynapseAI Portfolio | Naveen, AI Engineer',
+  title: "Naveen's Folio | AI Engineer",
   description:
     'Professional portfolio of Naveen, an AI Engineer specializing in Agentic AI, LangChain, RAG, and custom model training.',
 };

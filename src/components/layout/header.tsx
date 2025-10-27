@@ -1,24 +1,41 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { BrainCircuit, Menu, X } from 'lucide-react';
+import { BrainCircuit, Menu } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { navLinks } from '@/lib/data';
+import { cn } from '@/lib/utils';
 
 export function Header() {
   const [isSheetOpen, setIsSheetOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 10);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-sm">
+    <header
+      className={cn(
+        'sticky top-0 z-50 w-full transition-all duration-300',
+        isScrolled
+          ? 'border-b border-border/40 bg-background/80 backdrop-blur-sm'
+          : 'bg-transparent'
+      )}
+    >
       <div className="container flex h-16 max-w-screen-2xl items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <BrainCircuit className="h-6 w-6 text-primary" />
             <span className="font-bold font-headline sm:inline-block">
-              SynapseAI
+              Naveen's Folio
             </span>
           </Link>
         </div>
@@ -52,7 +69,7 @@ export function Header() {
                 onClick={() => setIsSheetOpen(false)}
               >
                 <BrainCircuit className="h-6 w-6 text-primary" />
-                <span className="font-bold font-headline">SynapseAI</span>
+                <span className="font-bold font-headline">Naveen's Folio</span>
               </Link>
               <div className="my-4 h-px w-full bg-border" />
               <div className="flex flex-col space-y-4">

@@ -12,7 +12,7 @@ export function Footer() {
           <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
             <div className="flex items-center gap-2 text-muted-foreground">
               <BrainCircuit className="h-6 w-6 text-primary" />
-              <p className="text-sm font-bold font-headline">SynapseAI</p>
+              <p className="text-sm font-bold font-headline">Naveen's Folio</p>
             </div>
             <div className="flex items-center gap-4">
               {socialLinks.map((social) => (
@@ -28,7 +28,7 @@ export function Footer() {
           </div>
           <div className="mt-8 text-center text-sm text-muted-foreground">
             <p>
-              &copy; {new Date().getFullYear()} SynapseAI Portfolio. All rights
+              &copy; {new Date().getFullYear()} Naveen's Folio. All rights
               reserved.
             </p>
           </div>

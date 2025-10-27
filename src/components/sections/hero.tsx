@@ -6,11 +6,11 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative bg-secondary py-24 sm:py-32 md:py-40 overflow-hidden"
+      className="relative bg-background pt-24 sm:pt-32 md:pt-40 overflow-hidden"
     >
       <div className="absolute inset-[-100%] animated-gradient bg-gradient-to-r from-background via-primary/20 to-accent/20"></div>
       <Container className="relative">
-        <div className="mx-auto max-w-3xl text-center">
+        <div className="mx-auto max-w-3xl text-center px-4 sm:px-6 lg:px-8">
           <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl">
             Naveen, AI Engineer
           </h1>
