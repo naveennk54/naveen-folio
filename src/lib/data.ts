@@ -14,6 +14,7 @@ import {
 import { PlaceHolderImages } from './placeholder-images';
 
 export const navLinks = [
+  { href: '#about', label: 'About' },
   { href: '#services', label: 'Services' },
   { href: '#projects', label: 'Projects' },
   { href: '#skills', label: 'Skills' },
