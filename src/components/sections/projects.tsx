@@ -30,7 +30,7 @@ export function Projects() {
           {projects.map((project) => (
             <Card
               key={project.title}
-              className="overflow-hidden transition-shadow duration-300 hover:shadow-2xl"
+              className="overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-accent/20 hover:-translate-y-2"
             >
               <div className="relative h-60 w-full">
                 <Image

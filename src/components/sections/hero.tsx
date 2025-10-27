@@ -9,7 +9,7 @@ export function Hero() {
       className="relative bg-secondary py-24 sm:py-32 md:py-40"
     >
       <div
-        className="absolute inset-0 bg-grid-slate-900/[0.04] bg-[10px_10px] [mask-image:linear-gradient(0deg,#fff,rgba(255,255,255,0))]"
+        className="absolute inset-0 bg-grid-slate-900/[0.04] bg-[10px_10px] [mask-image:linear-gradient(0deg,transparent,rgba(255,255,255,0.05))]"
         style={{
           backgroundSize: '32px 32px',
         }}

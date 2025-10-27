@@ -27,7 +27,7 @@ export function Skills() {
               {skills.map((skill) => (
                 <Tooltip key={skill.name}>
                   <TooltipTrigger asChild>
-                    <Badge className="cursor-default transform transition-transform duration-200 hover:scale-110 text-lg p-3 bg-card border-primary/20 border-2 shadow-sm hover:bg-accent hover:text-accent-foreground">
+                    <Badge className="cursor-default transform transition-transform duration-200 hover:scale-110 text-lg p-3 bg-card border-primary/20 border-2 shadow-sm hover:bg-primary/10 hover:text-primary">
                       <skill.icon className="mr-2 h-5 w-5" />
                       {skill.name}
                     </Badge>
