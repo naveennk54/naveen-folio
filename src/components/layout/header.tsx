@@ -25,7 +25,7 @@ export function Header() {
     <header
       className={cn(
         'sticky top-0 z-50 w-full transition-all duration-300',
-        isScrolled ? 'border-b border-border/40 bg-background/80 backdrop-blur-sm' : ''
+        isScrolled ? 'border-b border-border/40 bg-background/80 backdrop-blur-sm' : 'bg-transparent'
       )}
     >
       <div className="container flex h-16 max-w-7xl items-center px-4 sm:px-6 lg:px-8">
