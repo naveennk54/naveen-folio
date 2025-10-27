@@ -6,14 +6,9 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative bg-secondary py-24 sm:py-32 md:py-40"
+      className="relative bg-secondary py-24 sm:py-32 md:py-40 overflow-hidden"
     >
-      <div
-        className="absolute inset-0 bg-grid-slate-900/[0.04] bg-[10px_10px] [mask-image:linear-gradient(0deg,transparent,rgba(255,255,255,0.05))]"
-        style={{
-          backgroundSize: '32px 32px',
-        }}
-      ></div>
+      <div className="absolute inset-[-100%] animated-gradient bg-gradient-to-r from-background via-primary/20 to-accent/20"></div>
       <Container className="relative">
         <div className="mx-auto max-w-3xl text-center">
           <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl">

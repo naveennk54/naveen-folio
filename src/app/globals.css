@@ -13,7 +13,7 @@
     --popover: 231 15% 18%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 333 91% 61%;
+    --primary: 310 90% 70%;
     --primary-foreground: 210 40% 98%;
 
     --secondary: 231 15% 28%;
@@ -22,7 +22,7 @@
     --muted: 231 15% 28%;
     --muted-foreground: 240 5% 65%;
 
-    --accent: 187 83% 58%;
+    --accent: 180 90% 65%;
     --accent-foreground: 231 15% 18%;
 
     --destructive: 0 84.2% 60.2%;
@@ -30,7 +30,7 @@
 
     --border: 231 15% 28%;
     --input: 231 15% 28%;
-    --ring: 333 91% 61%;
+    --ring: 310 90% 70%;
 
     --radius: 0.5rem;
   }
@@ -45,7 +45,7 @@
     --popover: 231 15% 18%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 333 91% 61%;
+    --primary: 310 90% 70%;
     --primary-foreground: 210 40% 98%;
 
     --secondary: 231 15% 22%;
@@ -54,7 +54,7 @@
     --muted: 231 15% 28%;
     --muted-foreground: 240 5% 65%;
 
-    --accent: 187 83% 58%;
+    --accent: 180 90% 65%;
     --accent-foreground: 231 15% 18%;
 
     --destructive: 0 62.8% 30.6%;
@@ -62,7 +62,7 @@
 
     --border: 231 15% 28%;
     --input: 231 15% 28%;
-    --ring: 333 91% 61%;
+    --ring: 310 90% 70%;
   }
 }
 
@@ -78,5 +78,21 @@
   }
   section {
       @apply py-16 sm:py-20 md:py-24;
+  }
+  .animated-gradient {
+    animation: gradient-animation 15s ease infinite;
+    background-size: 400% 400%;
+  }
+
+  @keyframes gradient-animation {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
   }
 }
