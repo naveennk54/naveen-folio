@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { BrainCircuit, CodeXml, GitGraph, Database, Bot, Workflow } from 'lucide-react';
-import React, { useMemo } from 'react';
+import React, { useState, useEffect } from 'react';
 
 const icons = [
   { icon: BrainCircuit },
@@ -14,33 +14,38 @@ const icons = [
 ];
 
 const FloatingIcons = () => {
-  const iconDetails = useMemo(() => {
-    return Array.from({ length: 15 }).map((_, i) => {
-      const IconComponent = icons[i % icons.length].icon;
-      const size = Math.random() * 40 + 20; // Size between 20 and 60
-      const duration = Math.random() * 20 + 15; // Duration between 15s and 35s
-      const delay = Math.random() * 10;
-      const startX = Math.random() * 100;
-      const startY = Math.random() * 100;
-      const endX = Math.random() * 100;
-      const endY = Math.random() * 100;
-      const rotationStart = Math.random() * 360;
-      const rotationEnd = rotationStart + (Math.random() > 0.5 ? 180 : -180);
+  const [iconDetails, setIconDetails] = useState<any[]>([]);
 
-      return {
-        id: i,
-        Component: IconComponent,
-        size,
-        duration,
-        delay,
-        startX,
-        startY,
-        endX,
-        endY,
-        rotationStart,
-        rotationEnd,
-      };
-    });
+  useEffect(() => {
+    const generateIconDetails = () => {
+      return Array.from({ length: 15 }).map((_, i) => {
+        const IconComponent = icons[i % icons.length].icon;
+        const size = Math.random() * 40 + 20; // Size between 20 and 60
+        const duration = Math.random() * 20 + 15; // Duration between 15s and 35s
+        const delay = Math.random() * 10;
+        const startX = Math.random() * 100;
+        const startY = Math.random() * 100;
+        const endX = Math.random() * 100;
+        const endY = Math.random() * 100;
+        const rotationStart = Math.random() * 360;
+        const rotationEnd = rotationStart + (Math.random() > 0.5 ? 180 : -180);
+
+        return {
+          id: i,
+          Component: IconComponent,
+          size,
+          duration,
+          delay,
+          startX,
+          startY,
+          endX,
+          endY,
+          rotationStart,
+          rotationEnd,
+        };
+      });
+    };
+    setIconDetails(generateIconDetails());
   }, []);
 
   return (
