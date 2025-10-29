@@ -48,8 +48,8 @@ export function CursorFollower() {
       }}
       transition={{
         type: 'spring',
-        stiffness: 100,
-        damping: 20,
+        stiffness: 500,
+        damping: 30,
         mass: 0.5,
       }}
     />
