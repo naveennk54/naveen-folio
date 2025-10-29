@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Toaster } from '@/components/ui/toaster';
+import { CursorFollower } from '@/components/cursor-follower';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -28,6 +29,7 @@ export default function RootLayout({
         />
       </head>
       <body className="font-body antialiased">
+        <CursorFollower />
         <div className="flex min-h-screen flex-col">{children}</div>
         <Toaster />
       </body>
