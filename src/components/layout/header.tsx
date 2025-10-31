@@ -2,20 +2,16 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu } from 'lucide-react';
-import Image from 'next/image';
+import { Menu, BrainCircuit } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-
 
 export function Header() {
   const [isSheetOpen, setIsSheetOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const logo = PlaceHolderImages.find((img) => img.id === 'logo');
 
   useEffect(() => {
     const handleScroll = () => {
@@ -35,15 +31,7 @@ export function Header() {
       <div className="container flex h-16 max-w-7xl items-center px-4 sm:px-6 lg:px-8">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            {logo && (
-              <Image
-                src={logo.imageUrl}
-                alt="Naveen's Folio Logo"
-                width={32}
-                height={32}
-                className="h-8 w-8"
-              />
-            )}
+            <BrainCircuit className="h-6 w-6 text-primary" />
             <span className="font-bold font-headline sm:inline-block">
               Naveen's Folio
             </span>
@@ -78,15 +66,7 @@ export function Header() {
                 className="mr-6 flex items-center space-x-2"
                 onClick={() => setIsSheetOpen(false)}
               >
-                {logo && (
-                  <Image
-                    src={logo.imageUrl}
-                    alt="Naveen's Folio Logo"
-                    width={32}
-                    height={32}
-                    className="h-8 w-8"
-                  />
-                )}
+                <BrainCircuit className="h-6 w-6 text-primary" />
                 <span className="font-bold font-headline">Naveen's Folio</span>
               </Link>
               <div className="my-4 h-px w-full bg-border" />

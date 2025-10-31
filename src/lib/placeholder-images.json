@@ -33,8 +33,8 @@
     {
       "id": "logo",
       "description": "The logo for Naveen's Folio.",
-      "imageUrl": "https://storage.googleapis.com/aai-web-samples/user-assets/and-1721323389812.png",
-      "imageHint": "portfolio logo"
+      "imageUrl": "https://images.unsplash.com/photo-1755435140567-3c9df5ceffa1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYnN0cmFjdCUyMGxvZ298ZW58MHx8fHwxNzYxNzk4NjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract logo"
     }
   ]
 }
