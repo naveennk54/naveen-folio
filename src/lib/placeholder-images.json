@@ -29,6 +29,12 @@
       "description": "A professional headshot of Naveen.",
       "imageUrl": "https://storage.googleapis.com/aai-web-samples/user-assets/and-1721245722329.png",
       "imageHint": "professional headshot"
+    },
+    {
+      "id": "logo",
+      "description": "The logo for Naveen's Folio.",
+      "imageUrl": "https://storage.googleapis.com/aai-web-samples/user-assets/and-1721323389812.png",
+      "imageHint": "portfolio logo"
     }
   ]
 }
