@@ -32,7 +32,7 @@ export const services = [
     icon: CodeXml,
     title: 'Custom Model Development',
     description:
-      'Designing and training bespoke AI models, including CNNs and fine-tuning on proprietary data, to meet your specific needs.',
+      'Designing and training bespoke AI models, including CNNs, RAG, and fine-tuning on proprietary data, to meet your specific needs.',
   },
   {
     icon: Workflow,
