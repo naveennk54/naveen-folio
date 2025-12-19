@@ -5,7 +5,13 @@ import Link from 'next/link';
 import { Menu, BrainCircuit } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from '@/components/ui/sheet';
 import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
 
@@ -25,7 +31,9 @@ export function Header() {
     <header
       className={cn(
         'sticky top-0 z-50 w-full transition-all duration-300',
-        isScrolled ? 'border-b border-border/40 bg-background/80 backdrop-blur-sm' : 'bg-transparent border-b border-transparent'
+        isScrolled
+          ? 'border-b border-border/40 bg-background/80 backdrop-blur-sm'
+          : 'bg-transparent border-b border-transparent'
       )}
     >
       <div className="container flex h-16 max-w-7xl items-center px-4 sm:px-6 lg:px-8">
@@ -61,6 +69,9 @@ export function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
+              <SheetHeader>
+                <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
+              </SheetHeader>
               <Link
                 href="/"
                 className="mr-6 flex items-center space-x-2"
