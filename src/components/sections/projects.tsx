@@ -11,7 +11,7 @@ import {
 import { projects } from '@/lib/data';
 import { Container } from '../container';
 import { Button } from '../ui/button';
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink, BookText } from 'lucide-react';
 import { MotionWrapper } from '../motion-wrapper';
 
 export function Projects() {
@@ -59,10 +59,14 @@ export function Projects() {
                     ))}
                   </div>
                 </CardContent>
-                <CardFooter>
+                <CardFooter className='gap-4'>
                    <Button variant="outline" disabled>
                     <ExternalLink className="mr-2 h-4 w-4" />
                     View Project
+                  </Button>
+                  <Button variant="outline" disabled>
+                    <BookText className="mr-2 h-4 w-4" />
+                    View Documentation
                   </Button>
                 </CardFooter>
               </Card>
