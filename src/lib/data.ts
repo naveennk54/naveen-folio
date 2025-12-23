@@ -127,5 +127,5 @@ export const skills = [
 
 export const socialLinks = [
   { href: 'https://github.com/your-username', label: 'GitHub' },
-  { href: 'https://linkedin.com/in/your-profile', label: 'LinkedIn' },
+  { href: 'https://www.linkedin.com/in/naveen-kumar-0b426320b', label: 'LinkedIn' },
 ];
