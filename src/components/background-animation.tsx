@@ -1,17 +1,26 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { useState, useEffect } from 'react';
 
 export function BackgroundAnimation() {
-  const paths = Array.from({ length: 50 }).map((_, i) => {
-    const q1y = i * 40 + Math.sin(i) * 100;
-    const q1x = 480;
-    const q2y = i * 40 + Math.cos(i) * 100;
-    const q2x = 960;
-    const t1y = i * 40 + Math.sin(i) * 50;
-    const t1x = 2020;
-    return `M -100, ${i * 40 + -200} Q ${q1x}, ${q1y}, ${q2x}, ${q2y} T ${t1x}, ${t1y}`;
-  });
+  const [paths, setPaths] = useState<string[]>([]);
+
+  useEffect(() => {
+    const generatedPaths = Array.from({ length: 50 }).map((_, i) => {
+      const q1y = i * 40 + Math.sin(i) * 100;
+      const q1x = 480;
+      const q2y = i * 40 + Math.cos(i) * 100;
+      const q2x = 960;
+      const t1y = i * 40 + Math.sin(i) * 50;
+      const t1x = 2020;
+      return `M -100, ${
+        i * 40 + -200
+      } Q ${q1x}, ${q1y}, ${q2x}, ${q2y} T ${t1x}, ${t1y}`;
+    });
+    setPaths(generatedPaths);
+  }, []);
+
   return (
     <motion.div
       initial={{ opacity: 0 }}
