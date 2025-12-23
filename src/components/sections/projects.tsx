@@ -13,7 +13,6 @@ import { Container } from '../container';
 import { Button } from '../ui/button';
 import { ExternalLink, BookText } from 'lucide-react';
 import { MotionWrapper } from '../motion-wrapper';
-import { BackgroundAnimation } from '../background-animation';
 
 export function Projects() {
   return (
@@ -37,9 +36,13 @@ export function Projects() {
                 className="overflow-hidden transition-all duration-500 ease-in-out hover:shadow-2xl hover:shadow-accent/30 hover:-translate-y-3 h-full flex flex-col"
               >
                 <div className="relative h-60 w-full overflow-hidden">
-                  <div className='absolute inset-0'>
-                    <BackgroundAnimation />
-                  </div>
+                  <Image
+                    src={project.imageUrl}
+                    alt={project.title}
+                    fill
+                    className="object-cover"
+                    data-ai-hint={project.imageHint}
+                  />
                   <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
                 </div>
                 <CardHeader>
