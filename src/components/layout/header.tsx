@@ -14,6 +14,7 @@ import {
 } from '@/components/ui/sheet';
 import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
+import { Container } from '../container';
 
 export function Header() {
   const [isSheetOpen, setIsSheetOpen] = useState(false);
@@ -36,7 +37,7 @@ export function Header() {
           : 'bg-transparent border-b border-transparent'
       )}
     >
-      <div className="container flex h-16 max-w-7xl items-center px-4 sm:px-6 lg:px-8">
+      <Container className="flex h-16 items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <BrainCircuit className="h-6 w-6 text-primary" />
@@ -96,7 +97,7 @@ export function Header() {
             </SheetContent>
           </Sheet>
         </div>
-      </div>
+      </Container>
     </header>
   );
 }
