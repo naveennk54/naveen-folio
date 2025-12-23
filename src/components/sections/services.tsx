@@ -22,7 +22,7 @@ export function Services() {
           {services.map((service, i) => (
             <MotionWrapper key={service.title} delay={i * 0.1}>
               <Card
-                className="transform transition-all duration-500 ease-in-out hover:-translate-y-3 hover:shadow-2xl hover:shadow-primary/40 h-full"
+                className="transform transition-all duration-500 ease-in-out hover:-translate-y-3 hover:shadow-2xl hover:shadow-primary/40 h-full flex flex-col"
               >
                 <CardHeader className="flex flex-row items-center gap-4">
                   <div className="rounded-lg bg-primary/10 p-3 ring-1 ring-primary/40">
@@ -32,7 +32,7 @@ export function Services() {
                     {service.title}
                   </CardTitle>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="flex-grow">
                   <p className="text-muted-foreground">
                     {service.description}
                   </p>
