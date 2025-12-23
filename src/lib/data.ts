@@ -35,6 +35,12 @@ export const services = [
       'Designing and training bespoke AI models, including CNNs, RAG, and fine-tuning on proprietary data, to meet your specific needs.',
   },
   {
+    icon: Monitor,
+    title: 'Web Development',
+    description:
+      'Creating responsive, high-performance websites and web applications to bring your ideas to life online.',
+  },
+  {
     icon: Workflow,
     title: 'n8n Automation',
     description:
