@@ -126,6 +126,6 @@ export const skills = [
 ];
 
 export const socialLinks = [
-  { href: 'https://github.com', label: 'GitHub' },
-  { href: 'https://linkedin.com', label: 'LinkedIn' },
+  { href: 'https://github.com/your-username', label: 'GitHub' },
+  { href: 'https://linkedin.com/in/your-profile', label: 'LinkedIn' },
 ];

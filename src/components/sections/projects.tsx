@@ -63,13 +63,17 @@ export function Projects() {
                   </div>
                 </CardContent>
                 <CardFooter className="gap-4">
-                  <Button variant="outline" disabled>
-                    <ExternalLink className="mr-2 h-4 w-4" />
-                    View Project
+                  <Button asChild variant="outline">
+                    <Link href="#">
+                      <ExternalLink className="mr-2 h-4 w-4" />
+                      View Project
+                    </Link>
                   </Button>
-                  <Button variant="outline" disabled>
-                    <BookText className="mr-2 h-4 w-4" />
-                    View Documentation
+                  <Button asChild variant="outline">
+                    <Link href="#">
+                      <BookText className="mr-2 h-4 w-4" />
+                      View Documentation
+                    </Link>
                   </Button>
                 </CardFooter>
               </Card>
