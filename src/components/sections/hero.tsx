@@ -7,7 +7,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative bg-background pt-24 sm:pt-32 md:pt-40 overflow-hidden"
+      className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-background"
     >
       <div className="absolute inset-[-100%] animated-gradient bg-gradient-to-r from-background via-primary/20 to-accent/20"></div>
       <Container className="relative">
