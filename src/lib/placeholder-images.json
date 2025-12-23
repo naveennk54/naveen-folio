@@ -9,13 +9,13 @@
     {
       "id": "project-2",
       "description": "Illustration of a RAG pipeline processing documents.",
-      "imageUrl": "https://images.unsplash.com/photo-1555949963-ff9898a73a73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWIlMjBkZXZlbG9wbWVudCUyMGFic3RyYWN0fGVufDB8fHx8MTcyMTI0NjU2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1555949963-ff9898a73a73?ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWIlMjBkZXZlbG9wbWVudCUyMGFic3RyYWN0fGVufDB8fHx8MTcyMTI0NjU2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "document processing"
     },
     {
       "id": "project-3",
       "description": "Visual of a CNN identifying text in an image.",
-      "imageUrl": "https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2RpbmclMjBhYnN0cmFjdHxlbnwwfHx8fDE3MjEyNDY1OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2RpbmclMjBhYnN0cmFjdHxlbnwwfHx8fDE3MjEyNDY1OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "text recognition"
     },
     {
@@ -27,7 +27,7 @@
     {
       "id": "about-me",
       "description": "A professional headshot of Naveen.",
-      "imageUrl": "https://storage.googleapis.com/aai-web-samples/user-assets/and-1721245722329.png",
+      "imageUrl": "https://storage.googleapis.com/aai-web-samples/user-assets/and-1721319401300.png",
       "imageHint": "professional headshot"
     }
   ]
