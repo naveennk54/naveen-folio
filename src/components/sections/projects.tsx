@@ -1,4 +1,7 @@
+'use client';
+
 import Image from 'next/image';
+import Link from 'next/link';
 import { Badge } from '@/components/ui/badge';
 import {
   Card,
@@ -8,13 +11,14 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { projects } from '@/lib/data';
+import { projects, socialLinks } from '@/lib/data';
 import { Container } from '../container';
 import { Button } from '../ui/button';
-import { ExternalLink, BookText } from 'lucide-react';
+import { ExternalLink, Github, BookText } from 'lucide-react';
 import { MotionWrapper } from '../motion-wrapper';
 
 export function Projects() {
+  const githubLink = socialLinks.find((link) => link.label === 'GitHub');
   return (
     <section id="projects" className="bg-secondary">
       <Container>
@@ -32,9 +36,7 @@ export function Projects() {
         <div className="mx-auto mt-16 grid max-w-none grid-cols-1 gap-8 lg:grid-cols-2">
           {projects.map((project, i) => (
             <MotionWrapper key={project.title} delay={i * 0.1}>
-              <Card
-                className="overflow-hidden transition-all duration-500 ease-in-out hover:shadow-2xl hover:shadow-accent/30 hover:-translate-y-3 h-full flex flex-col"
-              >
+              <Card className="overflow-hidden transition-all duration-500 ease-in-out hover:shadow-2xl hover:shadow-accent/30 hover:-translate-y-3 h-full flex flex-col">
                 <div className="relative h-60 w-full overflow-hidden">
                   <Image
                     src={project.imageUrl}
@@ -60,8 +62,8 @@ export function Projects() {
                     ))}
                   </div>
                 </CardContent>
-                <CardFooter className='gap-4'>
-                   <Button variant="outline" disabled>
+                <CardFooter className="gap-4">
+                  <Button variant="outline" disabled>
                     <ExternalLink className="mr-2 h-4 w-4" />
                     View Project
                   </Button>
@@ -74,6 +76,16 @@ export function Projects() {
             </MotionWrapper>
           ))}
         </div>
+        <MotionWrapper>
+          <div className="mt-16 flex justify-center">
+            <Button asChild variant="ghost" size="lg">
+              <a href={githubLink?.href} target="_blank" rel="noopener noreferrer">
+                And more
+                <Github />
+              </a>
+            </Button>
+          </div>
+        </MotionWrapper>
       </Container>
     </section>
   );
