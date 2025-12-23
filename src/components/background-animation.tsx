@@ -7,6 +7,7 @@ export function BackgroundAnimation() {
   const [paths, setPaths] = useState<string[]>([]);
 
   useEffect(() => {
+    // Generate paths only on the client to prevent hydration mismatch
     const generatedPaths = Array.from({ length: 50 }).map((_, i) => {
       const q1y = i * 40 + Math.sin(i) * 100;
       const q1x = 480;
