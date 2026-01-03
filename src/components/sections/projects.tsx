@@ -64,13 +64,13 @@ export function Projects() {
                 </CardContent>
                 <CardFooter className="flex-col items-start gap-4 sm:flex-row sm:items-center">
                   <Button asChild variant="outline">
-                    <Link href="#">
+                    <Link href={project.projectUrl} target="_blank" rel="noopener noreferrer">
                       <ExternalLink className="mr-2 h-4 w-4" />
                       View Project
                     </Link>
                   </Button>
                   <Button asChild variant="outline">
-                    <Link href="#">
+                    <Link href={project.documentationUrl} target="_blank" rel="noopener noreferrer">
                       <BookText className="mr-2 h-4 w-4" />
                       View Documentation
                     </Link>

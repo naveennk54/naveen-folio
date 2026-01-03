@@ -55,7 +55,9 @@ export const projects = [
       'Developed a multi-agent system using LangGraph for a customer support chatbot that can handle complex queries and escalate to human agents when necessary.',
     tags: ['Agentic AI', 'LangChain', 'RAG', 'LangGraph'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-1')?.imageUrl ?? '',
-    imageHint: PlaceHolderImages.find((img) => img.id === 'project-1')?.imageHint ?? ''
+    imageHint: PlaceHolderImages.find((img) => img.id === 'project-1')?.imageHint ?? '',
+    projectUrl: 'https://swift-support-agent.streamlit.app/',
+    documentationUrl: '#',
   },
   {
     title: 'Advanced RAG Pipeline for Research',
@@ -63,7 +65,9 @@ export const projects = [
       'Built a Retrieval-Augmented Generation pipeline with Pinecone to provide accurate, context-aware answers from a vast corpus of scientific papers.',
     tags: ['RAG', 'Pinecone', 'LangChain'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-2')?.imageUrl ?? '',
-    imageHint: PlaceHolderImages.find((img) => img.id === 'project-2')?.imageHint ?? ''
+    imageHint: PlaceHolderImages.find((img) => img.id === 'project-2')?.imageHint ?? '',
+    projectUrl: '#',
+    documentationUrl: '#',
   },
   {
     title: 'Custom CNN for Document OCR',
@@ -71,7 +75,9 @@ export const projects = [
       'Trained a Convolutional Neural Network for Optical Character Recognition to digitize and process information from scanned invoices with over 98% accuracy.',
     tags: ['CNN', 'OCR', 'Custom Model'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-3')?.imageUrl ?? '',
-    imageHint: PlaceHolderImages.find((img) => img.id === 'project-3')?.imageHint ?? ''
+    imageHint: PlaceHolderImages.find((img) => img.id === 'project-3')?.imageHint ?? '',
+    projectUrl: '#',
+    documentationUrl: '#',
   },
   {
     title: 'Automated Content Moderation',
@@ -79,7 +85,9 @@ export const projects = [
       'Created an n8n workflow integrated with a fine-tuned model to automatically flag and categorize user-generated content, reducing manual moderation time by 80%.',
     tags: ['Finetuning', 'n8n Automation', 'API'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-4')?.imageUrl ?? '',
-    imageHint: PlaceHolderImages.find((img) => img.id === 'project-4')?.imageHint ?? ''
+    imageHint: PlaceHolderImages.find((img) => img.id === 'project-4')?.imageHint ?? '',
+    projectUrl: '#',
+    documentationUrl: '#',
   },
 ];
 
