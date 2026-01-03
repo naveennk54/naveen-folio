@@ -4,25 +4,25 @@ import Image from 'next/image';
 import { Container } from '../container';
 import { MotionWrapper } from '../motion-wrapper';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { BrainCircuit, Code, Award } from 'lucide-react';
+import { BrainCircuit, Code, Award, Zap, Rocket, Lightbulb } from 'lucide-react';
 
 export function About() {
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-me');
   const stats = [
     {
+      value: 'Fast',
+      label: 'Learner',
+      icon: Zap,
+    },
+    {
       value: '5+',
-      label: 'Years of Experience',
-      icon: Award,
+      label: 'Projects',
+      icon: Rocket,
     },
     {
-      value: '20+',
-      label: 'AI Projects Completed',
-      icon: BrainCircuit,
-    },
-    {
-      value: '1M+',
-      label: 'Lines of Code Written',
-      icon: Code,
+      value: 'Problem',
+      label: 'Solver',
+      icon: Lightbulb,
     },
   ];
 
