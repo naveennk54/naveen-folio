@@ -66,7 +66,7 @@ export const projects = [
     tags: ['RAG', 'Pinecone', 'LangChain'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-2')?.imageUrl ?? '',
     imageHint: PlaceHolderImages.find((img) => img.id === 'project-2')?.imageHint ?? '',
-    projectUrl: '#',
+    projectUrl: 'https://research-rag-agent.streamlit.app/',
     documentationUrl: '#',
   },
   {
