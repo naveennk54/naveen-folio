@@ -55,8 +55,8 @@ export async function handleContactSubmit(
         const fileContent = await fs.readFile(filePath, 'utf-8');
         inquiries = JSON.parse(fileContent);
       } catch (error: any) {
-        // If file doesn't exist, it's fine, we'll create it.
-        if (error.code !== 'ENOENT') {
+        // If file doesn't exist or is empty, it's fine, we'll create it.
+        if (error.code !== 'ENOENT' && !(error instanceof SyntaxError)) {
           throw error;
         }
       }
