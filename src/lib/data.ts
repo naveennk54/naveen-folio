@@ -57,7 +57,7 @@ export const projects = [
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-1')?.imageUrl ?? '',
     imageHint: PlaceHolderImages.find((img) => img.id === 'project-1')?.imageHint ?? '',
     projectUrl: 'https://swift-support-agent.streamlit.app/',
-    documentationUrl: '#',
+    documentationUrl: 'https://docs.google.com/document/d/1juMB3gEoj9ZB3UT3lhpKBub-Smuhd5ISqRfFgZWArMg/edit?usp=sharing',
   },
   {
     title: 'Advanced RAG Pipeline for Research',
