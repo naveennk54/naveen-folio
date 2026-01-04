@@ -63,7 +63,7 @@ export const projects = [
     title: 'Advanced RAG Pipeline for Research',
     description:
       'Built a Retrieval-Augmented Generation pipeline with Pinecone to provide accurate, context-aware answers from a vast corpus of scientific papers.',
-    tags: ['RAG', 'Pinecone', 'LangChain'],
+    tags: ['RAG', 'Pinecone', 'LangChain', 'Streamlit'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-2')?.imageUrl ?? '',
     imageHint: PlaceHolderImages.find((img) => img.id === 'project-2')?.imageHint ?? '',
     projectUrl: 'https://research-rag-agent.streamlit.app/',
