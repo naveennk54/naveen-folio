@@ -53,7 +53,7 @@ export const projects = [
     title: 'Agentic AI Customer Support',
     description:
       'Developed a multi-agent system using LangGraph for a customer support chatbot that can handle complex queries and escalate to human agents when necessary.',
-    tags: ['Agentic AI', 'LangChain', 'RAG', 'LangGraph'],
+    tags: ['Agentic AI', 'LangChain', 'RAG', 'LangGraph', 'Streamlit'],
     imageUrl: PlaceHolderImages.find((img) => img.id === 'project-1')?.imageUrl ?? '',
     imageHint: PlaceHolderImages.find((img) => img.id === 'project-1')?.imageHint ?? '',
     projectUrl: 'https://swift-support-agent.streamlit.app/',
