@@ -79,7 +79,7 @@ export const projects = [
     projectUrl: '#',
     documentationUrl: '#',
   },
-  {
+    {
     title: 'Automated Content Moderation',
     description:
       'Created an n8n workflow integrated with a fine-tuned model to automatically flag and categorize user-generated content, reducing manual moderation time by 80%.',
@@ -140,6 +140,6 @@ export const skills = [
 ];
 
 export const socialLinks = [
-  { href: 'https://github.com/your-username', label: 'GitHub' },
+  { href: 'https://github.com/Naveenk54', label: 'GitHub' },
   { href: 'https://www.linkedin.com/in/naveen-kumar-0b426320b', label: 'LinkedIn' },
 ];
